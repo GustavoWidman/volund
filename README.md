@@ -17,9 +17,13 @@ Unattended Multiagent Program Optimization*. SSRN.
 https://doi.org/10.2139/ssrn.7610439
 
 Machine-readable citation metadata is in [CITATION.cff](CITATION.cff).
-The paper and this repository, its code and data included, are available under
-[CC BY 4.0](LICENSE). Third-party material keeps its own license: the fonts in
-`paper/fonts/` are under the [GUST Font License](paper/fonts/GUST-FONT-LICENSE.txt).
+
+- The code is under the [MIT license](LICENSE): `scripts/` and the Python, C++ and
+  shell programs in `experiments/`.
+- Everything else is under [CC BY 4.0](LICENSE-CC-BY-4.0), like the paper on SSRN:
+  the manuscript, the data, the study's records and the documentation.
+- The fonts in `paper/fonts/` keep the
+  [GUST Font License](paper/fonts/GUST-FONT-LICENSE.txt).
 
 ## Start here
 

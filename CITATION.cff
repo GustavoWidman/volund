@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "If you use Volund or its supporting materials, please cite the paper below."
 type: software
-license: CC-BY-4.0
+# The code. The paper, the data and the records are under CC BY 4.0, see README.md.
+license: MIT
 title: "Volund: Study code and supporting materials"
 authors:
   - family-names: Widman
