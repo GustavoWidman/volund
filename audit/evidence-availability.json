@@ -19,7 +19,7 @@
     "doi": "10.2139/ssrn.7610439",
     "url": "https://doi.org/10.2139/ssrn.7610439",
     "license": "CC-BY-4.0",
-    "license_scope": "Paper and repository, code and data included; bundled fonts keep the GUST Font License."
+    "license_scope": "Paper, data, records and documentation. The code is under the MIT license, and bundled fonts keep the GUST Font License."
   },
   "availability_note": "The submitted PDFs and manuscript sources retain submission-stage availability wording. The repository is now public, but the separate evidence archive has not been publicly deposited."
 }
