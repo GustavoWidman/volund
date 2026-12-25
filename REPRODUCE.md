@@ -9,6 +9,8 @@ no inference, native timing, campaign execution or endpoint reselection occurs.
 ```sh
 python3 -B scripts/verify_repository.py
 python3 -B scripts/reproduce_arithmetic.py
+# The tests refuse a temporary folder behind a symlink, as macOS has.
+export TMPDIR="$(cd "${TMPDIR:-/tmp}" && pwd -P)"
 (
   cd experiments/unattended-optimization-v3
   python3 -B -m unittest discover -s analysis/reproduction -p 'test_*.py' -v
