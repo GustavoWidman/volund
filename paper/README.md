@@ -16,9 +16,8 @@ results do not establish general superiority or a whole-run cost bound.
 
 This paper is publicly available on [SSRN](https://doi.org/10.2139/ssrn.7610439).
 It was posted on 15 October 2026, by Gustavo Wagon Widman and Laiza Ribeiro Silva.
-The paper on SSRN is licensed under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); that license does not
-assign a license to the repository's code or data. See the
+The paper and this repository are licensed under [CC BY 4.0](../LICENSE), except
+for the fonts in `fonts/`, which keep the GUST Font License. See the
 [citation metadata](../CITATION.cff).
 
 The submitted PDFs and their manuscript sources are preserved unchanged in this

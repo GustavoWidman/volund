@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use Volund or its supporting materials, please cite the paper below."
 type: software
+license: CC-BY-4.0
 title: "Volund: Study code and supporting materials"
 authors:
   - family-names: Widman
@@ -25,4 +26,3 @@ preferred-citation:
   publisher:
     name: SSRN
   license: CC-BY-4.0
-  notes: "The CC BY 4.0 license applies to the paper on SSRN, not to this repository's code or data."
