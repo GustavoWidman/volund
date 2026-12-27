@@ -7,7 +7,7 @@
   "present_evidence_files": 61087,
   "full_only_omitted_files": 21571,
   "replay_requires_separate_archive": true,
-  "repository_status": "Public: contains the manuscript, code and selected supporting evidence described in README.md and REPRODUCE.md; not all raw logs or provenance records.",
+  "repository_status": "Public: contains the manuscript, code and selected supporting evidence described in readme.md, docs/evidence.md and REPRODUCE.md; not all raw logs or provenance records.",
   "paper_publication": {
     "status": "Publicly available on SSRN",
     "title": "Volund: An Empirical Study of Unattended Multiagent Program Optimization",
