@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="278" viewBox="0 0 600 278" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>how many times faster the three final programs are on each kind of input. new inputs: one stream and all, mixed 4.37, 9.89, 14.61; a few very busy streams 3.30, 6.82, 8.10; a great many streams 2.94, 7.16, 7.35; long stretches of time 1.52, 3.95, 5.66; short stretches of time 1.07, 2.48, 2.83; small batches 1.84, 1.87, 1.87. other sizes too: one stream and all, mixed 5.27, 11.91, 13.79; a few very busy streams 3.74, 12.18, 9.36; a great many streams 2.58, 6.50, 6.00; long stretches of time 1.67, 4.33, 6.31; short stretches of time 0.91, 2.67, 3.53; small batches 1.61, 1.78, 1.28.</title>
+<text x="0" y="17" fill="#f0f6fc" font-size="16" font-weight="600" text-anchor="start">times faster, by kind of input</text>
+<text x="302.5" y="50" fill="#f0f6fc" font-size="14" font-weight="600" text-anchor="middle">new inputs</text>
+<text x="239.5" y="71" fill="#9198a1" font-size="14" font-weight="400" text-anchor="middle">run 1</text>
+<text x="302.5" y="71" fill="#9198a1" font-size="14" font-weight="400" text-anchor="middle">run 2</text>
+<text x="365.5" y="71" fill="#9198a1" font-size="14" font-weight="400" text-anchor="middle">run 3</text>
+<text x="505.5" y="50" fill="#f0f6fc" font-size="14" font-weight="600" text-anchor="middle">other sizes too</text>
+<text x="442.5" y="71" fill="#9198a1" font-size="14" font-weight="400" text-anchor="middle">run 1</text>
+<text x="505.5" y="71" fill="#9198a1" font-size="14" font-weight="400" text-anchor="middle">run 2</text>
+<text x="568.5" y="71" fill="#9198a1" font-size="14" font-weight="400" text-anchor="middle">run 3</text>
+<text x="0" y="103" fill="#f0f6fc" font-size="15" font-weight="400" text-anchor="start">one stream and all, mixed</text>
+<rect x="209.0" y="83" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.45"/>
+<text x="239.5" y="103" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">4.37</text>
+<rect x="272.0" y="83" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.69"/>
+<text x="302.5" y="103" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">9.89</text>
+<rect x="335.0" y="83" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.75"/>
+<text x="365.5" y="103" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">14.6</text>
+<rect x="412.0" y="83" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.50"/>
+<text x="442.5" y="103" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">5.27</text>
+<rect x="475.0" y="83" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.75"/>
+<text x="505.5" y="103" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">11.9</text>
+<rect x="538.0" y="83" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.75"/>
+<text x="568.5" y="103" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">13.8</text>
+<text x="0" y="135" fill="#f0f6fc" font-size="15" font-weight="400" text-anchor="start">a few very busy streams</text>
+<rect x="209.0" y="115" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.36"/>
+<text x="239.5" y="135" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">3.30</text>
+<rect x="272.0" y="115" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.58"/>
+<text x="302.5" y="135" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">6.82</text>
+<rect x="335.0" y="115" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.63"/>
+<text x="365.5" y="135" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">8.10</text>
+<rect x="412.0" y="115" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.40"/>
+<text x="442.5" y="135" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">3.74</text>
+<rect x="475.0" y="115" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.75"/>
+<text x="505.5" y="135" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">12.2</text>
+<rect x="538.0" y="115" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.67"/>
+<text x="568.5" y="135" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">9.36</text>
+<text x="0" y="167" fill="#f0f6fc" font-size="15" font-weight="400" text-anchor="start">a great many streams</text>
+<rect x="209.0" y="147" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.33"/>
+<text x="239.5" y="167" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">2.94</text>
+<rect x="272.0" y="147" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.59"/>
+<text x="302.5" y="167" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">7.16</text>
+<rect x="335.0" y="147" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.60"/>
+<text x="365.5" y="167" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">7.35</text>
+<rect x="412.0" y="147" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.29"/>
+<text x="442.5" y="167" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">2.58</text>
+<rect x="475.0" y="147" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.57"/>
+<text x="505.5" y="167" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">6.50</text>
+<rect x="538.0" y="147" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.54"/>
+<text x="568.5" y="167" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">6.00</text>
+<text x="0" y="199" fill="#f0f6fc" font-size="15" font-weight="400" text-anchor="start">long stretches of time</text>
+<rect x="209.0" y="179" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.13"/>
+<text x="239.5" y="199" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">1.52</text>
+<rect x="272.0" y="179" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.41"/>
+<text x="302.5" y="199" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">3.95</text>
+<rect x="335.0" y="179" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.52"/>
+<text x="365.5" y="199" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">5.66</text>
+<rect x="412.0" y="179" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.16"/>
+<text x="442.5" y="199" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">1.67</text>
+<rect x="475.0" y="179" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.44"/>
+<text x="505.5" y="199" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">4.33</text>
+<rect x="538.0" y="179" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.56"/>
+<text x="568.5" y="199" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">6.31</text>
+<text x="0" y="231" fill="#f0f6fc" font-size="15" font-weight="400" text-anchor="start">short stretches of time</text>
+<rect x="209.0" y="211" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.02"/>
+<text x="239.5" y="231" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">1.07</text>
+<rect x="272.0" y="211" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.27"/>
+<text x="302.5" y="231" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">2.48</text>
+<rect x="335.0" y="211" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.31"/>
+<text x="365.5" y="231" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">2.83</text>
+<rect x="412.0" y="211" width="61.0" height="30" rx="3" fill="#4a72ad" fill-opacity="0.55"/>
+<text x="442.5" y="231" fill="#f0f6fc" font-size="14" font-weight="600" text-anchor="middle">0.91</text>
+<rect x="475.0" y="211" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.30"/>
+<text x="505.5" y="231" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">2.67</text>
+<rect x="538.0" y="211" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.38"/>
+<text x="568.5" y="231" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">3.53</text>
+<text x="0" y="263" fill="#f0f6fc" font-size="15" font-weight="400" text-anchor="start">small batches</text>
+<rect x="209.0" y="243" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.18"/>
+<text x="239.5" y="263" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">1.84</text>
+<rect x="272.0" y="243" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.19"/>
+<text x="302.5" y="263" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">1.87</text>
+<rect x="335.0" y="243" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.19"/>
+<text x="365.5" y="263" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">1.87</text>
+<rect x="412.0" y="243" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.14"/>
+<text x="442.5" y="263" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">1.61</text>
+<rect x="475.0" y="243" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.17"/>
+<text x="505.5" y="263" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">1.78</text>
+<rect x="538.0" y="243" width="61.0" height="30" rx="3" fill="#c25a1e" fill-opacity="0.07"/>
+<text x="568.5" y="263" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">1.28</text>
+</svg>
